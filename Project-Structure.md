@@ -2,17 +2,17 @@
 
 The project is consisted of two parts. One is Django project folder and the other is docker related component.
 
-- Repository: /
-- Django source files: /src/
-- Django pip requirements: /requirements.txt
-- Docker image definition: /Dockerfile
-- Docker-compose definitions: /docker-compose.yml, /docker-compose.override.yml
+- Repository: `./`
+- Django source files: `./src/`
+- Django pip requirements: `./requirements.txt`
+- Docker image definition: `./Dockerfile`
+- Docker-compose definitions: `./docker-compose.yml`, `./docker-compose.override.yml`
 
 Above files and folders are considered crucial for running `study.plus.or.kr`.
 
 # Docker-compose
 
-This project is powered by docker and docker-compose, which is a well-known container technology.
+This project is powered by docker and docker-compose, which are a well-known container technology.
 
 Docker-compose is used to maintain the entire components required to start `study.plus.or.kr`.
 
