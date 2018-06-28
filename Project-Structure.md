@@ -5,7 +5,7 @@ This project is powered by docker and docker-compose, which is a well-known cont
 Docker-compose is used to maintain the entire components required to start `study.plus.or.kr`.
 
 - DB
-  - Image: postgres:latest
+  - Image: `postgres:latest`
   - Expose: tcp/5432
 - Web
   - Image: built in repository
@@ -15,7 +15,7 @@ Required settings such as `DJANGO_SECRET_KEY` should be filled up in `docker-com
 
 - `docker-compose.override.dev.yml`
   - Debug mode enabled
-  - Mounts development folder `src`, all changes in the folder will immediately effect the container
+  - Mounts development folder `src`, all changes in the folder will immediately affect the container
 - `docker-compose.override.production.yml`
   - Debug mode disabled
   - Mounts static serving files and uploaded files folder for consistent behavior after image rebuild
