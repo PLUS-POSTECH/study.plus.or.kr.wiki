@@ -20,7 +20,7 @@ In development mode, your source code base is mounted on the container which mak
 
 ## Production (Release)
 
-You can use 'docker-compose.override.production.yml` to `docker-compose.override.yml` to configure the running environment under release mode. Also, you have to fill the 'DJANGO_SECRET_KEY` and `DJANGO_ALLOWED_HOSTS` field in the file to make system work properly.
+You can use `docker-compose.override.production.yml` to `docker-compose.override.yml` to configure the running environment under release mode. Also, you have to fill the 'DJANGO_SECRET_KEY` and `DJANGO_ALLOWED_HOSTS` field in the file to make system work properly.
 
 In production mode, any failures occurred will be silenced in webpage but only be recorded in log file. For static serving and uploaded files, it will mount a corresponding folders on the container. However, your source code is hard copied to the container, so any code changes outside the container will not affect the running service.
 
