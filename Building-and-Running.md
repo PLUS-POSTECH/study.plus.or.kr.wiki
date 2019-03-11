@@ -63,4 +63,5 @@ So, the following commands are possible to use:
 docker-compose exec web python manage.py createsuperuser  # (Create user with privileges)
 docker-compose exec web python manage.py makemigrations  # (Create migration file from model changes)
 docker-compose exec web python manage.py migrate  # (Execute migration to sync db with models)
+docker-compose exec web python manage.py shell
 ```
